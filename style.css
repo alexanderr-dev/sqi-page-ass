@@ -1,0 +1,140 @@
+*{
+    padding: 0px;
+    margin: 0PX;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #FFFFFF;
+}
+
+.navbar{
+    background-color: #FFFFFF;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 7px 25px;
+    border: 0.2px solid grey ;
+    border-top: none;
+    border-left: none;
+    border-right: none;
+}
+
+.navbar ul{
+    display: inline-block;
+    margin-right: 200px;
+}
+
+.navbar img{
+    width: 80PX;
+    margin-left: 210px;
+
+}
+
+.navbar ul li{
+    display: inline-block;
+    padding: 0px 18px;
+
+}
+
+.navbar ul li a{
+    color: #5262AC;
+    text-decoration: none;
+    font-weight: 600;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+}
+
+.parentheader1{
+    display: flex;
+    align-content: center;
+    justify-content: space-evenly;
+    padding: 0px 50px;
+    margin: 10px 50px 60px 15px;
+}
+
+.header1{
+    padding: 70px 10px 0px 60px;
+
+} 
+
+.header1 h1{
+    font-size: 64px;
+    color: #000E42;
+
+}
+
+.header1 p{
+    font-weight: 500;
+    font-size: 18px;
+    padding-top: 10px;
+}
+
+.header1 button{
+    padding: 20px 25px 20px 30px;
+    margin-top: 35px;
+    background-color: #00208A;
+    border-radius: 20px;
+    color: #FFFFFF;
+}
+
+.header1 button a{
+    text-decoration: none;
+    color: #FFFFFF;
+}
+
+.parentheader1 img{
+    width: 510px;
+}
+
+/* .parentheader2{
+    
+} */
+
+.parentheader2 h2{
+    font-weight: 600;
+    color: #050754;
+    font-size: 42px;
+    margin:  0px 0px 0px 235px;
+}
+
+.pflexy{
+    display: flex;
+    justify-content: space-evenly;
+    align-content: center;
+    margin: 40px 100px 0px 100px;
+    padding: 20px;
+}
+
+.flex3{
+    margin-right: -45px;
+    margin-left: -45px;
+}
+
+.flex3 img{
+    width: 300px;
+}
+
+.flex3 h3{
+    font-size: 20px;
+    font-weight: 700;
+    color: #000E54;
+    margin: 15px 0px;
+}
+
+.flex3 p{
+    font-weight: 500;
+    font-size: 16px;
+    color: #7A6666;
+    margin-bottom: 40px;
+}
+
+.flex3 a{
+    padding: 10px;
+    border: 2px solid #26364E;
+    color: #26364E;
+    text-decoration: none;
+    border-top: none;
+    border-left: none;
+    border-right: none;
+}
